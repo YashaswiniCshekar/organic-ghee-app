@@ -4,14 +4,13 @@
   "description": "this project is learning purpose nodejs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon src/app.js -e js,hbs"
-  },
+  "start": "node app.js"
+},
   "author": "rohit kawade",
   "license": "ISC",
   "dependencies": {
     "body-parser": "^1.20.0",
-    "express": "^4.19.2",
+    "express": "^4.22.2",
     "express-fileupload": "^1.4.0",
     "express-session": "^1.17.3",
     "hbs": "^4.2.0",
@@ -19,5 +18,13 @@
     "node-localstorage": "^2.2.1",
     "nodemon": "^2.0.20"
   },
-  "devDependencies": {}
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Msocial123/organic-ghee.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/Msocial123/organic-ghee/issues"
+  },
+  "homepage": "https://github.com/Msocial123/organic-ghee#readme"
 }

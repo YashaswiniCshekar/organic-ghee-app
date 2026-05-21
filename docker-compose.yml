@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+
+  organic-ghee-app:
+    image: organic-ghee-app:latest
+    container_name: organic_ghee_container
+
+    ports:
+      - "3004:4000"
+
+    networks:
+      - organic-ghee-network
+
+networks:
+  organic-ghee-network:
+    driver: bridge
